@@ -409,8 +409,13 @@ input::placeholder {
   }
 }
 
-@media screen and (max-width: 430px) {
+@media screen and (max-width: 440px) {
   .productive-holder p {
     width: 290px;
+  }
+
+  .navbar {
+    padding-left: 10px;
+    padding-right: 10px;
   }
 }
